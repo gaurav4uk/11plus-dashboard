@@ -626,5 +626,188 @@
    ]
   ],
   "img": "assets/scans/week3/wkd.jpg"
+ },
+ {
+  "id": "w4-mon",
+  "w": 4,
+  "k": "mon",
+  "s": "Maths: fractions and decimals",
+  "sc": 13,
+  "mx": 14,
+  "t": 11,
+  "wr": [
+   [
+    5,
+    "6.5 − 2.75",
+    "3.75",
+    "3.75 (answer is correct; marked wrong, please check)",
+    "Fractions & decimals"
+   ]
+  ],
+  "img": "assets/scans/week4/mon.jpg"
+ },
+ {
+  "id": "w4-tue",
+  "w": 4,
+  "k": "tue",
+  "s": "Verbal Reasoning",
+  "sc": 12,
+  "mx": 12,
+  "t": 13,
+  "wr": [],
+  "img": "assets/scans/week4/tue.jpg"
+ },
+ {
+  "id": "w4-wed",
+  "w": 4,
+  "k": "wed",
+  "s": "Maths: measures with units",
+  "sc": 9,
+  "mx": 14,
+  "t": null,
+  "wr": [
+   [
+    4,
+    "Width: area 48 sq cm, length 8 cm",
+    "32 cm in total",
+    "6 cm",
+    "Measures"
+   ],
+   [
+    5,
+    "09:35 to 12:10",
+    "2:45",
+    "2 h 35 min",
+    "Measures"
+   ],
+   [
+    6,
+    "3 h 40 min after 8:35 am",
+    "12:15 am",
+    "12:15 pm (am/pm slip)",
+    "Measures"
+   ],
+   [
+    7,
+    "4:25 pm + 1 h 50 min",
+    "6:25 pm",
+    "6:15 pm",
+    "Measures"
+   ],
+   [
+    12,
+    "2.5 kg − 750 g in grams",
+    "1.250 kg",
+    "1,750 g",
+    "Measures"
+   ]
+  ],
+  "img": "assets/scans/week4/wed.jpg"
+ },
+ {
+  "id": "w4-thu",
+  "w": 4,
+  "k": "thu",
+  "s": "English",
+  "sc": 7,
+  "mx": 12,
+  "t": null,
+  "wr": [
+   [
+    1,
+    "What Dev was told about the clock",
+    "it had been closed for years",
+    "it had stopped years ago",
+    "Comprehension"
+   ],
+   [
+    2,
+    "Why Dev froze",
+    "because he heard the clock",
+    "surprised or frightened: the ‘stopped’ clock was ticking",
+    "Comprehension"
+   ],
+   [
+    4,
+    "How Gran felt, with evidence",
+    "relieved, ‘so he’s finally home’",
+    "calm, not surprised (arguably acceptable)",
+    "Comprehension"
+   ],
+   [
+    5,
+    "Who is ‘he’?",
+    "blank",
+    "someone returning home, with a reason",
+    "Comprehension"
+   ],
+   [
+    8,
+    "Punctuate speech",
+    "punctuation incomplete",
+    "“Where have you been?” asked Gran.",
+    "Grammar & spelling"
+   ]
+  ],
+  "img": "assets/scans/week4/thu.jpg"
+ },
+ {
+  "id": "w4-fri",
+  "w": 4,
+  "k": "fri",
+  "s": "Non-Verbal Reasoning",
+  "sc": 9,
+  "mx": 12,
+  "t": null,
+  "wr": [
+   [
+    3,
+    "Squares in a 4 × 4 grid",
+    "26",
+    "30",
+    "Shape & spatial"
+   ],
+   [
+    7,
+    "Up arrow in a vertical mirror",
+    "down",
+    "up",
+    "Shape & spatial"
+   ],
+   [
+    12,
+    "Triangles in a square with both diagonals",
+    "5",
+    "8",
+    "Shape & spatial"
+   ]
+  ],
+  "img": "assets/scans/week4/fri.jpg"
+ },
+ {
+  "id": "w4-wkd",
+  "w": 4,
+  "k": "wkd",
+  "s": "Mixed multiple-choice quiz",
+  "sc": 10,
+  "mx": 12,
+  "t": null,
+  "wr": [
+   [
+    6,
+    "Perimeter of 7 cm × 4 cm",
+    "D (18 cm)",
+    "B (22 cm)",
+    "Measures"
+   ],
+   [
+    9,
+    "40 min after 11:35 am",
+    "A (12:05 pm)",
+    "B (12:15 pm)",
+    "Measures"
+   ]
+  ],
+  "img": "assets/scans/week4/wkd.jpg"
  }
 ]
