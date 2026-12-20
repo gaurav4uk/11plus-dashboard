@@ -1,0 +1,985 @@
+[
+  {
+    "id": "w1-mon",
+    "w": 1,
+    "k": "mon",
+    "s": "Maths: number",
+    "sc": 13,
+    "mx": 14,
+    "t": null,
+    "wr": [[12, "9 classes × 28 children", "196", "252", "Multiplication"]],
+    "img": "assets/scans/week1/mon.jpg"
+  },
+  {
+    "id": "w1-tue",
+    "w": 1,
+    "k": "tue",
+    "s": "Verbal Reasoning",
+    "sc": 7,
+    "mx": 10,
+    "t": null,
+    "wr": [
+      [6, "Word ladder CAT to DOG", "DOT", "COT, COG", "Codes & word play"],
+      [8, "Letter code: DOG", "—", "EPH", "Codes & word play"],
+      [9, "Anagram of LISTEN", "Entlis", "SILENT", "Codes & word play"]
+    ],
+    "img": "assets/scans/week1/tue.jpg"
+  },
+  {
+    "id": "w1-wed",
+    "w": 1,
+    "k": "wed",
+    "s": "Maths: fractions, measures, shape",
+    "sc": 10,
+    "mx": 14,
+    "t": null,
+    "wr": [
+      [6, "0.5 as a fraction", "0.5", "1/2", "Fractions & decimals"],
+      [7, "Area, 7 cm × 5 cm", "24 cm", "35 sq cm", "Measures"],
+      [10, "Film 2:45 pm + 1 h 50", "4:45 pm", "4:35 pm", "Measures"],
+      [13, "5 apples cost £2.20: one apple", "54p", "44p", "Measures"]
+    ],
+    "img": "assets/scans/week1/wed.jpg"
+  },
+  {
+    "id": "w1-thu",
+    "w": 1,
+    "k": "thu",
+    "s": "English",
+    "sc": 9,
+    "mx": 12,
+    "t": null,
+    "wr": [
+      [
+        1,
+        "Time of day in the story",
+        "in the morning",
+        "early morning, before sunrise (acceptable)",
+        "Comprehension"
+      ],
+      [
+        3,
+        "What “glittered … like diamonds” tells you",
+        "It was looking cool",
+        "sparkled or shone brightly",
+        "Comprehension"
+      ],
+      [9, "Punctuate speech", "blank", "“Where are you going?” asked Mum.", "Grammar & spelling"]
+    ],
+    "img": "assets/scans/week1/thu.jpg"
+  },
+  {
+    "id": "w1-fri",
+    "w": 1,
+    "k": "fri",
+    "s": "Non-Verbal Reasoning",
+    "sc": 8,
+    "mx": 11,
+    "t": null,
+    "wr": [
+      [6, "Reflect an arrow pointing left", "left", "right", "Shape & spatial"],
+      [8, "Squares in a 2 × 2 grid", "4 × 4", "5", "Shape & spatial"],
+      [10, "Dot moves 3 corners clockwise", "south east", "bottom-left", "Shape & spatial"]
+    ],
+    "img": "assets/scans/week1/fri.jpg"
+  },
+  {
+    "id": "w1-wkd",
+    "w": 1,
+    "k": "wkd",
+    "s": "Mixed quiz",
+    "sc": 9,
+    "mx": 10,
+    "t": null,
+    "wr": [[4, "Next: 3, 6, 12, 24", "27", "48", "Sequences"]],
+    "img": "assets/scans/week1/wkd.jpg"
+  },
+  {
+    "id": "w2-mon",
+    "w": 2,
+    "k": "mon",
+    "s": "Maths: multiplication and division",
+    "sc": 14,
+    "mx": 14,
+    "t": 7,
+    "wr": [],
+    "img": "assets/scans/week2/mon.jpg"
+  },
+  {
+    "id": "w2-tue",
+    "w": 2,
+    "k": "tue",
+    "s": "Verbal Reasoning",
+    "sc": 8,
+    "mx": 10,
+    "t": 10,
+    "wr": [
+      [7, "Next: Z, X, V, T", "V", "R", "Sequences"],
+      [9, "Code (A=1): DOG", "4-14-7", "4-15-7", "Codes & word play"]
+    ],
+    "img": "assets/scans/week2/tue.jpg"
+  },
+  {
+    "id": "w2-wed",
+    "w": 2,
+    "k": "wed",
+    "s": "Maths: decimals, money, time, shape",
+    "sc": 9,
+    "mx": 14,
+    "t": 14,
+    "wr": [
+      [1, "3/10 as a decimal", "1.3", "0.3", "Fractions & decimals"],
+      [5, "10 − 6.25", "4.75", "3.75", "Fractions & decimals"],
+      [6, "2/3 = ?/12", "4", "8", "Fractions & decimals"],
+      [7, "Simplify 6/8", "—", "3/4", "Fractions & decimals"],
+      [8, "Change from £5 for 3 × £1.35", "£3.65", "95p", "Measures"]
+    ],
+    "img": "assets/scans/week2/wed.jpg"
+  },
+  {
+    "id": "w2-thu",
+    "w": 2,
+    "k": "thu",
+    "s": "English",
+    "sc": 8,
+    "mx": 12,
+    "t": 14,
+    "wr": [
+      [
+        2,
+        "Why Priya held Gran’s hand",
+        "so she doesn’t get lost",
+        "afraid the crowd would sweep her away (arguably acceptable)",
+        "Comprehension"
+      ],
+      [
+        5,
+        "How Priya feels, with evidence",
+        "Afraid (no evidence)",
+        "one word plus a phrase from the text",
+        "Comprehension"
+      ],
+      [6, "Meaning of “reassuring”", "—", "comforting, easing worry", "Comprehension"],
+      [7, "Adverb in “ran quickly”", "ran", "quickly", "Grammar & spelling"]
+    ],
+    "img": "assets/scans/week2/thu.jpg"
+  },
+  {
+    "id": "w2-fri",
+    "w": 2,
+    "k": "fri",
+    "s": "Non-Verbal Reasoning",
+    "sc": 8,
+    "mx": 11,
+    "t": 12,
+    "wr": [
+      [2, "Triangle turned 180°", "right", "down", "Shape & spatial"],
+      [6, "Triangles in a square with both diagonals", "12", "8", "Shape & spatial"],
+      [11, "Edges of a cube", "8", "12", "Shape & spatial"]
+    ],
+    "img": "assets/scans/week2/fri.jpg"
+  },
+  {
+    "id": "w2-wkd",
+    "w": 2,
+    "k": "wkd",
+    "s": "Mixed quiz",
+    "sc": 6,
+    "mx": 10,
+    "t": 7,
+    "wr": [
+      [4, "Next: 1, 4, 9, 16", "26", "25", "Sequences"],
+      [5, "Plural of baby", "babyes", "babies", "Grammar & spelling"],
+      [8, "Sides of a hexagon", "5", "6", "Shape & spatial"],
+      [
+        10,
+        "Punctuate: its a lovely day said Sam",
+        "blank",
+        "“It’s a lovely day,” said Sam.",
+        "Grammar & spelling"
+      ]
+    ],
+    "img": "assets/scans/week2/wkd.jpg"
+  },
+  {
+    "id": "w3-mon",
+    "w": 3,
+    "k": "mon",
+    "s": "Maths: fractions and decimals",
+    "sc": 10,
+    "mx": 14,
+    "t": 9,
+    "wr": [
+      [2, "0.09 as a fraction", "9/10 (unclear)", "9/100", "Fractions & decimals"],
+      [7, "Simplify 8/12", "blank", "2/3", "Fractions & decimals"],
+      [12, "5/8 + 2/8", "8.6", "7/8", "Fractions & decimals"],
+      [14, "2.5 L − 0.75 L", "0.75 L", "1.75 L", "Fractions & decimals"]
+    ],
+    "img": "assets/scans/week3/mon.jpg"
+  },
+  {
+    "id": "w3-tue",
+    "w": 3,
+    "k": "tue",
+    "s": "Verbal Reasoning",
+    "sc": 8,
+    "mx": 12,
+    "t": 11,
+    "wr": [
+      [
+        2,
+        "Meaning of vanish",
+        "disapear (spelling; choice was correct)",
+        "disappear",
+        "Vocabulary"
+      ],
+      [3, "Opposite of hostile", "angry", "friendly", "Vocabulary"],
+      [4, "Opposite of sufficient", "enough", "too little", "Vocabulary"],
+      [7, "Letters of BAD added (A=1)", "G=1 (working shows 7)", "7", "Codes & word play"]
+    ],
+    "img": "assets/scans/week3/tue.jpg"
+  },
+  {
+    "id": "w3-wed",
+    "w": 3,
+    "k": "wed",
+    "s": "Maths: area, perimeter, time, money",
+    "sc": 7,
+    "mx": 14,
+    "t": 13,
+    "wr": [
+      [1, "Area of 9 cm × 6 cm", "54 cm", "54 sq cm (units)", "Measures"],
+      [2, "Perimeter of 9 cm × 6 cm", "method only", "30 cm", "Measures"],
+      [4, "Width: perimeter 20, length 6", "5 cm", "4 cm", "Measures"],
+      [7, "08:45 to 11:20", "2:25", "2 h 35 min", "Measures"],
+      [8, "4 pens cost £3.20: one pen", "85p", "80p", "Measures"],
+      [10, "3 × £2.45 from £10", "£7.55", "£2.65", "Measures"],
+      [14, "8 × 5 minus 3 × 2 cut out", "5 cm by 3 cm", "34 sq cm", "Measures"]
+    ],
+    "img": "assets/scans/week3/wed.jpg"
+  },
+  {
+    "id": "w3-thu",
+    "w": 3,
+    "k": "thu",
+    "s": "English",
+    "sc": 7,
+    "mx": 12,
+    "t": 19,
+    "wr": [
+      [
+        1,
+        "What ‘colour of old slate’ tells you",
+        "it is grey",
+        "dark grey and stormy",
+        "Comprehension"
+      ],
+      [4, "How Mr Patel really felt", "parent", "nervous, with evidence", "Comprehension"],
+      [
+        5,
+        "Why Maya counted",
+        "waiting for the storm to go",
+        "to judge how far away the storm was",
+        "Comprehension"
+      ],
+      [11, "Punctuate speech", "blank", "“Where are we going?” asked Tom.", "Grammar & spelling"],
+      [12, "Plurals of city and knife", "citys, knifes", "cities, knives", "Grammar & spelling"]
+    ],
+    "img": "assets/scans/week3/thu.jpg"
+  },
+  {
+    "id": "w3-fri",
+    "w": 3,
+    "k": "fri",
+    "s": "Non-Verbal Reasoning",
+    "sc": 10,
+    "mx": 12,
+    "t": 13,
+    "wr": [
+      [5, "Squares in a 3 × 3 grid", "9", "14", "Shape & spatial"],
+      [7, "Dot moves 2 corners clockwise, 3 steps", "top right", "bottom-right", "Shape & spatial"]
+    ],
+    "img": "assets/scans/week3/fri.jpg"
+  },
+  {
+    "id": "w3-wkd",
+    "w": 3,
+    "k": "wkd",
+    "s": "Mixed multiple-choice quiz",
+    "sc": 8,
+    "mx": 12,
+    "t": 11,
+    "wr": [
+      [1, "7 × 8", "A (54)", "B (56)", "Multiplication"],
+      [5, "Correct speech sentence", "D", "B", "Grammar & spelling"],
+      [7, "Next: 1, 4, 9, 16, 25", "B (34)", "C (36)", "Sequences"],
+      [11, "Edges of a cube", "B (8)", "D (12)", "Shape & spatial"]
+    ],
+    "img": "assets/scans/week3/wkd.jpg"
+  },
+  {
+    "id": "w4-mon",
+    "w": 4,
+    "k": "mon",
+    "s": "Maths: fractions and decimals",
+    "sc": 13,
+    "mx": 14,
+    "t": 11,
+    "wr": [
+      [
+        5,
+        "6.5 − 2.75",
+        "3.75",
+        "3.75 (answer is correct; marked wrong, please check)",
+        "Fractions & decimals"
+      ]
+    ],
+    "img": "assets/scans/week4/mon.jpg"
+  },
+  {
+    "id": "w4-tue",
+    "w": 4,
+    "k": "tue",
+    "s": "Verbal Reasoning",
+    "sc": 12,
+    "mx": 12,
+    "t": 13,
+    "wr": [],
+    "img": "assets/scans/week4/tue.jpg"
+  },
+  {
+    "id": "w4-wed",
+    "w": 4,
+    "k": "wed",
+    "s": "Maths: measures with units",
+    "sc": 9,
+    "mx": 14,
+    "t": null,
+    "wr": [
+      [4, "Width: area 48 sq cm, length 8 cm", "32 cm in total", "6 cm", "Measures"],
+      [5, "09:35 to 12:10", "2:45", "2 h 35 min", "Measures"],
+      [6, "3 h 40 min after 8:35 am", "12:15 am", "12:15 pm (am/pm slip)", "Measures"],
+      [7, "4:25 pm + 1 h 50 min", "6:25 pm", "6:15 pm", "Measures"],
+      [12, "2.5 kg − 750 g in grams", "1.250 kg", "1,750 g", "Measures"]
+    ],
+    "img": "assets/scans/week4/wed.jpg"
+  },
+  {
+    "id": "w4-thu",
+    "w": 4,
+    "k": "thu",
+    "s": "English",
+    "sc": 7,
+    "mx": 12,
+    "t": null,
+    "wr": [
+      [
+        1,
+        "What Dev was told about the clock",
+        "it had been closed for years",
+        "it had stopped years ago",
+        "Comprehension"
+      ],
+      [
+        2,
+        "Why Dev froze",
+        "because he heard the clock",
+        "surprised or frightened: the ‘stopped’ clock was ticking",
+        "Comprehension"
+      ],
+      [
+        4,
+        "How Gran felt, with evidence",
+        "relieved, ‘so he’s finally home’",
+        "calm, not surprised (arguably acceptable)",
+        "Comprehension"
+      ],
+      [5, "Who is ‘he’?", "blank", "someone returning home, with a reason", "Comprehension"],
+      [
+        8,
+        "Punctuate speech",
+        "punctuation incomplete",
+        "“Where have you been?” asked Gran.",
+        "Grammar & spelling"
+      ]
+    ],
+    "img": "assets/scans/week4/thu.jpg"
+  },
+  {
+    "id": "w4-fri",
+    "w": 4,
+    "k": "fri",
+    "s": "Non-Verbal Reasoning",
+    "sc": 9,
+    "mx": 12,
+    "t": null,
+    "wr": [
+      [3, "Squares in a 4 × 4 grid", "26", "30", "Shape & spatial"],
+      [7, "Up arrow in a vertical mirror", "down", "up", "Shape & spatial"],
+      [12, "Triangles in a square with both diagonals", "5", "8", "Shape & spatial"]
+    ],
+    "img": "assets/scans/week4/fri.jpg"
+  },
+  {
+    "id": "w4-wkd",
+    "w": 4,
+    "k": "wkd",
+    "s": "Mixed multiple-choice quiz",
+    "sc": 10,
+    "mx": 12,
+    "t": null,
+    "wr": [
+      [6, "Perimeter of 7 cm × 4 cm", "D (18 cm)", "B (22 cm)", "Measures"],
+      [9, "40 min after 11:35 am", "A (12:05 pm)", "B (12:15 pm)", "Measures"]
+    ],
+    "img": "assets/scans/week4/wkd.jpg"
+  },
+  {
+    "id": "w5-mon",
+    "w": 5,
+    "k": "mon",
+    "s": "Maths: time and duration",
+    "sc": 7,
+    "mx": 14,
+    "t": 17,
+    "wr": [
+      [
+        1,
+        "09:50 to 12:20",
+        "2:30",
+        "2 h 30 min (value right; marked wrong, please check)",
+        "Measures"
+      ],
+      [2, "11:45 to 14:10", "2:15", "2 h 25 min", "Measures"],
+      [4, "3 h 25 min after 1:50 pm", "5:15", "5:15 pm (value right; no pm)", "Measures"],
+      [
+        5,
+        "8:55 am to 3:20 pm",
+        "6:25",
+        "6 h 25 min (value right; marked wrong, please check)",
+        "Measures"
+      ],
+      [9, "21:10 in 12-hour time", "pm", "9:10 pm", "Measures"],
+      [
+        10,
+        "14:35 to 16:05",
+        "1:30",
+        "1 h 30 min (value right; marked wrong, please check)",
+        "Measures"
+      ],
+      [13, "5:50 pm to 8:15 pm, in minutes", "2:25", "145 minutes", "Measures"]
+    ],
+    "img": "assets/scans/week5/mon.jpg"
+  },
+  {
+    "id": "w5-tue",
+    "w": 5,
+    "k": "tue",
+    "s": "Verbal Reasoning",
+    "sc": 7,
+    "mx": 12,
+    "t": 18,
+    "wr": [
+      [
+        1,
+        "Meaning of ambitious",
+        "determinded (spelling; choice correct)",
+        "determined",
+        "Vocabulary"
+      ],
+      [6, "Next: 3, 8, 13, 18", "22", "23", "Sequences"],
+      [7, "Next: 1, 2, 4, 7, 11", "13", "16", "Sequences"],
+      [8, "Next: A, C, F, J", "L", "O", "Sequences"],
+      [11, "CAT to COW in two steps", "blank", "COT (or CAW)", "Codes & word play"]
+    ],
+    "img": "assets/scans/week5/tue.jpg"
+  },
+  {
+    "id": "w5-wed",
+    "w": 5,
+    "k": "wed",
+    "s": "Maths: measures, perimeter, money",
+    "sc": 7,
+    "mx": 14,
+    "t": 17,
+    "wr": [
+      [4, "Length: perimeter 30 cm, width 6 cm", "18 cm", "9 cm", "Measures"],
+      [5, "Length: area 72 sq cm, width 8 cm", "unclear", "9 cm", "Measures"],
+      [6, "12 × 7 rectangle minus 4 × 3", "32 sq cm", "72 sq cm", "Measures"],
+      [
+        10,
+        "1 h 15 min + 2 h 50 min",
+        "4:05",
+        "4 h 5 min (value right; marked wrong, please check)",
+        "Measures"
+      ],
+      [11, "3 × £1.80 + 95p, change from £10", "7.75", "£3.65", "Measures"],
+      [
+        13,
+        "Flour for 10 people (250 g for 4)",
+        "£6.25",
+        "625 g (right digits, wrong unit)",
+        "Measures"
+      ],
+      [14, "Perimeter, equilateral triangle 7.5 cm", "blank", "22.5 cm", "Measures"]
+    ],
+    "img": "assets/scans/week5/wed.jpg"
+  },
+  {
+    "id": "w5-thu",
+    "w": 5,
+    "k": "thu",
+    "s": "English",
+    "sc": 7,
+    "mx": 12,
+    "t": 13,
+    "wr": [
+      [
+        4,
+        "What gulls do when ‘wheeling and crying’",
+        "They are crying",
+        "circling in the air and calling out",
+        "Comprehension"
+      ],
+      [
+        5,
+        "Why Mr Hale stared at the boat",
+        "He was looking at his hard work",
+        "sad or thoughtful, with evidence from the text",
+        "Comprehension"
+      ],
+      [
+        7,
+        "Punctuate speech",
+        "“Is this your compass” asked the Harbour Master",
+        "“Is this your compass?” asked the harbour master.",
+        "Grammar & spelling"
+      ],
+      [
+        8,
+        "Punctuate speech",
+        "“I have fished here for fifty years”, said Mr Hale",
+        "“I have fished here for fifty years,” said Mr Hale.",
+        "Grammar & spelling"
+      ],
+      [9, "Plurals of life and fox", "foxes only", "lives; foxes", "Grammar & spelling"]
+    ],
+    "img": "assets/scans/week5/thu.jpg"
+  },
+  {
+    "id": "w5-fri",
+    "w": 5,
+    "k": "fri",
+    "s": "Non-Verbal Reasoning",
+    "sc": 9,
+    "mx": 12,
+    "t": 14,
+    "wr": [
+      [1, "Squares in a 4 × 4 grid", "24 + 3 (unclear)", "30", "Shape & spatial"],
+      [3, "Triangles in a triangle split into 4", "8", "5", "Shape & spatial"],
+      [4, "Left arrow in a horizontal mirror", "right", "left", "Shape & spatial"]
+    ],
+    "img": "assets/scans/week5/fri.jpg"
+  },
+  {
+    "id": "w5-wkd",
+    "w": 5,
+    "k": "wkd",
+    "s": "Exam-style quiz with answer sheet",
+    "sc": 8,
+    "mx": 12,
+    "t": 6,
+    "wr": [
+      [3, "55 min after 10:40 am", "C (11:45 am)", "B (11:35 am)", "Measures"],
+      [6, "Correct speech sentence", "B", "A", "Grammar & spelling"],
+      [8, "Next: 1, 2, 4, 7, 11", "B (15)", "C (16)", "Sequences"],
+      [11, "Faces of a cuboid", "C (8)", "B (6)", "Shape & spatial"]
+    ],
+    "img": "assets/scans/week5/wkd.jpg"
+  },
+  {
+    "id": "w6-mon",
+    "w": 6,
+    "k": "mon",
+    "s": "Maths: time and duration",
+    "sc": 12,
+    "mx": 14,
+    "t": 9,
+    "wr": [
+      [10, "6:50 pm to 9:20 pm, in minutes", "210 min", "150 min", "Measures"],
+      [14, "8:15 am to 9:05 am, in minutes", "1 h 10 min", "50 min", "Measures"]
+    ],
+    "img": "assets/scans/week6/mon.jpg"
+  },
+  {
+    "id": "w6-tue",
+    "w": 6,
+    "k": "tue",
+    "s": "Verbal Reasoning",
+    "sc": 9,
+    "mx": 12,
+    "t": 17,
+    "wr": [
+      [6, "Next: 2, 5, 9, 14", "19", "20", "Sequences"],
+      [8, "Next: 5, 10, 20, 40", "50", "80", "Sequences"],
+      [
+        12,
+        "PIG to PEN in two steps",
+        "PIN",
+        "PEG or PIN (answer is valid; marked wrong, please check)",
+        "Codes & word play"
+      ]
+    ],
+    "img": "assets/scans/week6/tue.jpg"
+  },
+  {
+    "id": "w6-wed",
+    "w": 6,
+    "k": "wed",
+    "s": "Maths: measures, missing sides, scaling",
+    "sc": 12,
+    "mx": 14,
+    "t": 15,
+    "wr": [
+      [7, "10 × 6 minus 2 × 2", "32", "56 sq cm", "Measures"],
+      [10, "4.5 kg − 1.75 kg in grams", "2.75 kg", "2,750 g (right value, wrong unit)", "Measures"]
+    ],
+    "img": "assets/scans/week6/wed.jpg"
+  },
+  {
+    "id": "w6-thu",
+    "w": 6,
+    "k": "thu",
+    "s": "English",
+    "sc": 9,
+    "mx": 12,
+    "t": 17,
+    "wr": [
+      [
+        3,
+        "‘Cold as a river’ technique",
+        "simily (spelling; choice (a) correct)",
+        "simile",
+        "Grammar & spelling"
+      ],
+      [
+        6,
+        "What made the scraping noise",
+        "Underground digging",
+        "a sensible idea with a reason from the passage",
+        "Comprehension"
+      ],
+      [10, "Plurals of key and leaf", "leaves only", "keys; leaves", "Grammar & spelling"]
+    ],
+    "img": "assets/scans/week6/thu.jpg"
+  },
+  {
+    "id": "w6-fri",
+    "w": 6,
+    "k": "fri",
+    "s": "Non-Verbal Reasoning",
+    "sc": 6,
+    "mx": 12,
+    "t": 10,
+    "wr": [
+      [2, "Squares in a 4 × 4 grid", "39", "30", "Shape & spatial"],
+      [4, "Triangles in a triangle split into 4", "8", "5", "Shape & spatial"],
+      [5, "Up arrow in a horizontal mirror", "up", "down", "Shape & spatial"],
+      [6, "Right arrow in a horizontal mirror", "left", "right", "Shape & spatial"],
+      [7, "Down arrow in a vertical mirror", "up", "down", "Shape & spatial"],
+      [
+        12,
+        "Odd one out: cube, cuboid, cylinder, prism, pyramid",
+        "cylinder",
+        "cylinder (answer is correct; marked wrong, please check)",
+        "Shape & spatial"
+      ]
+    ],
+    "img": "assets/scans/week6/fri.jpg"
+  },
+  {
+    "id": "w6-wkd",
+    "w": 6,
+    "k": "wkd",
+    "s": "Exam-style quiz with answer sheet",
+    "sc": 9,
+    "mx": 12,
+    "t": null,
+    "wr": [
+      [10, "Left arrow in a vertical mirror", "A (left)", "B (right)", "Shape & spatial"],
+      [11, "Edges of a cuboid", "B (8)", "D (12)", "Shape & spatial"],
+      [12, "Meaning of prompt", "C (quiet)", "B (on time)", "Vocabulary"]
+    ],
+    "img": "assets/scans/week6/wkd.jpg"
+  },
+  {
+    "id": "w7-mon",
+    "w": 7,
+    "k": "mon",
+    "s": "Maths: cut-outs and units",
+    "sc": 9,
+    "mx": 14,
+    "t": 10,
+    "wr": [
+      [1, "L-shape area: 9cm×6cm with 4cm×3cm removed from corner", "42 sq cm (54-12)", "Measures"],
+      [2, "L-shape area: 8cm×6cm with 2cm×2cm removed from corner", "44 sq cm (48-4)", "Measures"],
+      [3, "L-shape area: 14cm×10cm with 6cm×5cm removed", "110 sq cm (140-30)", "Measures"],
+      [
+        4,
+        "9cm×6cm with 4cm×3cm removed from corner making L-shape",
+        "42 sq cm (54-12)",
+        "Measures"
+      ],
+      [5, "Square 10cm side with 4cm square cut out", "84 sq cm (100-16)", "Measures"],
+      [6, "Rectangle 11cm×7cm perimeter", "36 cm", "Measures"],
+      [
+        7,
+        "5.2kg − 1.85kg in grams",
+        "3,350 g (value right; marked wrong, please check)",
+        "Measures"
+      ],
+      [
+        8,
+        "3.4L − 750ml in millilitres",
+        "2,650 ml (value right; marked wrong, please check)",
+        "Measures"
+      ],
+      [
+        9,
+        "2.5m − 85cm in centimetres",
+        "165 cm (value right; marked wrong, please check)",
+        "Measures"
+      ],
+      [
+        10,
+        "1.2km path, Sam walks 450m remaining",
+        "750 m (value right; marked wrong, please check)",
+        "Measures"
+      ],
+      [
+        11,
+        "Recipe: 200g sugar for 8 biscuits, for 20 biscuits",
+        "500 g (25g per biscuit × 20)",
+        "Measures"
+      ],
+      [12, "6 pens cost £4.50, 10 pens cost", "£7.50 (75p each)", "Measures"],
+      [13, "Write 0.75kg in grams", "750 g", "Measures"],
+      [14, "Bottle 1.5L, how many 250ml cups", "6 cups (1,500 ÷ 250)", "Measures"]
+    ],
+    "img": "assets/scans/week7/mon.jpg"
+  },
+  {
+    "id": "w7-tue",
+    "w": 7,
+    "k": "tue",
+    "s": "Verbal Reasoning",
+    "sc": 10,
+    "mx": 12,
+    "t": 14,
+    "wr": [
+      [1, "Meaning of abrupt: sudden / slow / quiet / wide", "sudden (choice correct)", "slow"],
+      [2, "Meaning of candid: honest / secret / loud / tired", "honest (choice correct)", "loud"],
+      [3, "Opposite of genuine: fake / real / pure / valuable", "fake (choice correct)", "real"],
+      [
+        4,
+        "Opposite of wary: careless / alert / afraid / watchful",
+        "careless (choice correct)",
+        "alert"
+      ],
+      [
+        5,
+        "Find odd one out: rough, jagged, rugged, smooth, bumpy",
+        "smooth (the others are rough)",
+        "Vocabulary"
+      ],
+      [6, "Continue: 3, 6, 12, 24, ?", "48 (doubling)", "Sequences"],
+      [7, "Continue: 1, 4, 10, 19, ?", "31 (gaps +3, +6, +9, +12)", "Sequences"],
+      [8, "Continue: 100, 91, 83, 76, ?", "70 (gaps −9, −8, −7, −6)", "Sequences"],
+      [
+        9,
+        "Continue: D, E, G, J, ?",
+        "L (positions 2,3,5,8: gaps +1,+2,+3, so +4 gives 12→L)",
+        "Sequences"
+      ],
+      [
+        10,
+        "In a code, each letter moves two places back: FOX",
+        "DMV (or DMW)",
+        "Codes & word play"
+      ],
+      [11, "Fish is to water as bird is to ?", "air (or sky)", "Analogies"],
+      [12, "Change BAD into BUN in two steps: BAD, ?, BUN", "BAN (or BUD)", "Word ladder"]
+    ],
+    "img": "assets/scans/week7/tue.jpg"
+  },
+  {
+    "id": "w7-wed",
+    "w": 7,
+    "k": "wed",
+    "s": "Maths: mixed practice",
+    "sc": 9,
+    "mx": 14,
+    "t": 12,
+    "wr": [
+      [1, "How long: 09:35 to 11:20", "1 hour 45 minutes", "Measures"],
+      [2, "What time: 2h 40min after 2:50pm", "5:30 pm", "Measures"],
+      [3, "Film 6:25pm to 9:10pm, minutes long", "165 minutes (35 + 120 + 10)", "Measures"],
+      [4, "0.6 + 0.85", "1.45", "Fractions & decimals"],
+      [5, "5 − 2.35", "2.65", "Fractions & decimals"],
+      [6, "3/4 of 36", "27", "Fractions & decimals"],
+      [7, "Simplify 12/16", "3/4", "Fractions & decimals"],
+      [8, "3/10 + 4/10", "7/10", "Fractions & decimals"],
+      [8, "Order: 0.4, 0.04, 0.44, 0.404", "0.04, 0.4, 0.404, 0.44", "Fractions & decimals"],
+      [9, "7 × 12", "84", "Multiplication"],
+      [10, "156 ÷ 4", "39", "Division"],
+      [
+        11,
+        "Mia buys 3 notebooks at £1.65 + pen 90p, change from £10",
+        "£4.15 (3×£1.65=£4.95 + 90p = £5.85)",
+        "Measures"
+      ],
+      [12, "Film 7:45pm lasts 2h 20min, end time", "10:05 pm", "Measures"],
+      [13, "Which greater: 3/8 or 0.4?", "0.4 (3/8 = 0.375)", "Fractions & decimals"]
+    ],
+    "img": "assets/scans/week7/wed.jpg"
+  },
+  {
+    "id": "w7-thu",
+    "w": 7,
+    "k": "thu",
+    "s": "English",
+    "sc": 9,
+    "mx": 12,
+    "t": 14,
+    "wr": [
+      [1, "What already gone when Ravi reached station", "The last train", "Comprehension"],
+      [2, "Find word meaning 'old and damaged'", "battered", "Comprehension"],
+      [
+        3,
+        "'Snatched' suggests about the wind",
+        "That the wind was strong, sudden and forceful",
+        "Comprehension"
+      ],
+      [
+        4,
+        "Why Ravi looked up/down track",
+        "Hoping someone would come for suitcase, or looking for owner",
+        "Comprehension (with evidence from passage)"
+      ],
+      [
+        5,
+        "What do you think might be inside suitcase",
+        "Any sensible idea with reason, e.g. old clothes/belongings",
+        "Comprehension (with reason from passage: 'battered and tied shut with string')"
+      ],
+      [
+        6,
+        "How does Ravi feel when paper blows away",
+        "Disappointed or frustrated",
+        "Evidence: he 'leaned closer' to read name but wind 'snatched the paper' away"
+      ],
+      [
+        7,
+        "Punctuate: 'is anyone here called ravi'",
+        "'Is anyone here? called Ravi.'",
+        "Grammar & spelling"
+      ],
+      [
+        8,
+        "Punctuate: 'this case is heavy said ravi'",
+        "'This case is heavy,' said Ravi.",
+        "Grammar & spelling"
+      ],
+      [9, "Punctuate: 'wait shouted a voice'", "'Wait!' shouted a voice.", "Grammar & spelling"],
+      [10, "Write plural of box and knife", "boxes; knives", "Grammar & spelling"],
+      [
+        11,
+        "Choose correct word: The wind (blew / blowed) the paper away",
+        "blew",
+        "Grammar & spelling"
+      ],
+      [12, "Choose correct spelling: wierd / weird / wired", "weird", "Grammar & spelling"]
+    ],
+    "img": "assets/scans/week7/thu.jpg"
+  },
+  {
+    "id": "w7-fri",
+    "w": 7,
+    "k": "fri",
+    "s": "Non-Verbal Reasoning",
+    "sc": 5,
+    "mx": 12,
+    "t": 11,
+    "wr": [
+      [1, "Arrow up in horizontal mirror (lake)", "down", "Shape & spatial"],
+      [2, "Arrow right in horizontal mirror (lake)", "right", "Shape & spatial"],
+      [3, "Arrow left in vertical mirror (wall)", "right", "Shape & spatial"],
+      [4, "Arrow down in vertical mirror (wall)", "down", "Shape & spatial"],
+      [5, "Arrow up in vertical mirror (wall)", "up", "Shape & spatial"],
+      [6, "Arrow left in horizontal mirror (lake)", "left", "Shape & spatial"],
+      [7, "Squares in 4×4 grid", "39 (marked wrong; correct is 30)", "Shape & spatial"],
+      [
+        8,
+        "Triangles in triangle split into 4",
+        "5 (marked wrong; correct is 5)",
+        "Shape & spatial"
+      ],
+      [9, "Squares in 5×5 grid", "55 (25+16+9+4+1)", "Shape & spatial"],
+      [
+        10,
+        "Large triangle split into 4 small triangles",
+        "5 (4 small + 1 large)",
+        "Shape & spatial"
+      ],
+      [
+        11,
+        "Square has both diagonals drawn, triangles any size",
+        "8 (4 small + 4 larger made of 2 small ones)",
+        "Shape & spatial"
+      ],
+      [
+        12,
+        "Cuboid faces, edges, corners: three numbers",
+        "5 faces, 9 edges, 6 corners",
+        "Shape & spatial"
+      ]
+    ],
+    "img": "assets/scans/week7/fri.jpg"
+  },
+  {
+    "id": "w7-wkd",
+    "w": 7,
+    "k": "wkd",
+    "s": "Exam-style quiz with answer sheet",
+    "sc": 8,
+    "mx": 12,
+    "t": null,
+    "wr": [
+      [1, "7 × 9", "B (56)", "A (63)", "Multiplication"],
+      [2, "3.2 − 1.75", "B (1.45)", "A (1.55)", "Decimals"],
+      [
+        3,
+        "9cm×6cm rectangle with 3cm×2cm cut out, area left",
+        "B (48 sq cm)",
+        "C (60 sq cm)",
+        "Measures"
+      ],
+      [4, "How many grams in 2.4kg", "C (2,400 g)", "A (24 g)", "Measures"],
+      [5, "Next: 3, 5, 9, 15, ?", "B (21)", "C (22)", "Sequences"],
+      [
+        6,
+        "Which sentence correct",
+        "B \"Who is there?,\" whispered Mia.",
+        "A \"Who is there?\" whispered Mia.",
+        "Grammar & spelling"
+      ],
+      [7, "Opposite of abrupt", "B (gradual)", "A (sudden)", "Vocabulary"],
+      [8, "Arrow down horizontal mirror", "A (up)", "D (right)", "Shape & spatial"],
+      [9, "Cuboid edges", "B (8)", "D (12)", "Shape & spatial"],
+      [10, "Squares in 3×3 grid", "C (14)", "A (9)", "Shape & spatial"],
+      [11, "Meaning of wary", "A (careful)", "B (tired)", "Vocabulary"],
+      [12, "40 min after 11:35am", "B (12:15 pm)", "A (12:05 pm)", "Measures"]
+    ],
+    "img": "assets/scans/week7/wkd.jpg"
+  }
+]
